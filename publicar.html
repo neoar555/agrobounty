@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AgroBounty - Publicar Cosecha</title>
+    <title>AgroBounty - Publicar Producto</title>
     <!-- SDK oficial de Supabase -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <link rel="stylesheet" href="./css/style.css">
@@ -17,7 +17,7 @@
     <header class="header-app">
         <div class="header-content">
             <a href="dashboard.html" class="text-xs" style="color: #ffffff; font-weight: 600; text-decoration: none;">← Volver</a>
-            <h1 style="font-size: 1rem; font-weight: 700;">Publicar Cosecha</h1>
+            <h1 style="font-size: 1rem; font-weight: 700;">Publicar Producto</h1>
             <span style="width: 2rem;"></span>
         </div>
     </header>
@@ -27,19 +27,19 @@
         <form id="publicarForm" class="form-card space-y-4">
             
             <div style="border-bottom: 1px solid #f1f5f9; padding-bottom: 0.5rem; margin-bottom: 0.5rem;">
-                <h2 class="text-sm font-bold" style="color: #1e293b;">Registra tu nuevo lote</h2>
-                <p class="text-xs" style="color: #64748b;">Asegúrate de activar tu GPS y tomar la foto en el campo.</p>
+                <h2 class="text-sm font-bold" style="color: #1e293b;">Registra tu nuevo producto</h2>
+                <p class="text-xs" style="color: #64748b;">Asegúrate de activar tu GPS y tomar la foto en donde tengas tus productos.</p>
             </div>
 
             <!-- Tipo de Producto -->
             <div class="form-group">
                 <label class="form-label">Tipo de producto</label>
-                <input type="text" id="tipoProducto" required class="input-field" placeholder="Ej. Tomate saladette o Aguacate Hass">
+                <input type="text" id="tipoProducto" required class="input-field" placeholder="Ej. Jitomate, Aguacate">
             </div>
 
             <!-- Cantidad y Unidad de Medida (Kg o Toneladas) -->
             <div class="form-group">
-                <label class="form-label">Cantidad disponible</label>
+                <label class="form-label">Cantidad disponible (Selecciona la unidad de medida indicada)</label>
                 <div style="display: flex; gap: 0.5rem;">
                     <input type="number" id="pesoKilos" required class="input-field" placeholder="Ej. 500 o 5" style="flex: 2;">
                     <select id="unidadMedida" class="input-field" style="flex: 1; background-color: #f8fafc; cursor: pointer;" onchange="actualizarEtiquetaPrecio()">
@@ -52,7 +52,7 @@
             <!-- Precio Base Dinámico -->
             <div class="form-group">
                 <label class="form-label" id="labelPrecioBase">Precio base por Tonelada (MXN)</label>
-                <input type="number" id="precioBase" required class="input-field" placeholder="Ej. 15000">
+                <input type="number" id="precioBase" required class="input-field" placeholder="Ej. 1500">
             </div>
 
             <!-- Fecha de Expiración -->
@@ -63,14 +63,14 @@
 
             <!-- Foto con la Cámara o Selector de Archivos -->
             <div class="form-group">
-                <label class="form-label">Fotografía real del lote</label>
+                <label class="form-label">Fotografía real del producto</label>
                 <input type="file" accept="image/*" capture="environment" id="fotoLote" required class="input-field text-xs" style="cursor: pointer;">
-                <p class="text-xs" style="color: #94a3b8; margin-top: 0.25rem; font-size: 10px;">En celular abrirá la cámara; en computadora podrás seleccionar un archivo.</p>
+                <p class="text-xs" style="color: #94a3b8; margin-top: 0.25rem; font-size: 10px;">En tu celular abrirá la cámara; en computadora podrás seleccionar un archivo.</p>
             </div>
 
             <!-- Coordenadas GPS (Automáticas) -->
             <div class="form-card" style="background-color: #f8fafc; padding: 0.75rem; border: 1px solid #e2e8f0;">
-                <span class="text-xs font-bold" style="color: #334155; display: block; margin-bottom: 0.25rem;">📍 Geolocalización GPS de la Parcela</span>
+                <span class="text-xs font-bold" style="color: #334155; display: block; margin-bottom: 0.25rem;">📍 Geolocalización GPS de tu producto</span>
                 <p id="gpsStatus" class="text-xs" style="color: #64748b; margin: 0;">Obteniendo coordenadas GPS...</p>
             </div>
 
@@ -106,7 +106,7 @@
             </div>
 
             <div class="form-card" style="background-color: #f8fafc; padding: 0.75rem; font-size: 0.75rem;" class="space-y-4">
-                <p style="color: #64748b;">Concepto: Microtransacción por lote</p>
+                <p style="color: #64748b;">Concepto: Microtransacción por publicación</p>
                 <p class="font-bold text-sm" style="color: #1e293b; margin-top: 0.25rem;">Monto a pagar: $80.00 MXN</p>
             </div>
 
@@ -120,7 +120,7 @@
             </div>
 
             <button type="button" id="btnPagarYPublicar" class="btn-green" style="padding: 0.75rem; background-color: #059669;">
-                Pagar $80 MXN y Activar Lote
+                Pagar $80 MXN y Activar Publicación
             </button>
         </div>
     </div>

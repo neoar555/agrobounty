@@ -32,7 +32,7 @@
         <!-- Banner de Instalación PWA (Oculto por defecto) -->
         <div id="bannerInstalar" class="hidden form-card" style="background-color: #f0fdf4; border: 1px solid #bbf7d0; text-align: center; margin-bottom: 1rem; padding: 1rem;">
             <p class="text-xs font-bold" style="color: #166534; margin-bottom: 0.5rem;">📲 ¡Instala AgroBounty en tu dispositivo!</p>
-            <p class="text-xs" style="color: #475569; margin-bottom: 0.75rem;">Accede más rápido a las subastas express desde tu pantalla de inicio.</p>
+            <p class="text-xs" style="color: #475569; margin-bottom: 0.75rem;">Accede más rápido a las subastas desde tu pantalla de inicio.</p>
             <button id="btnEjecutarInstalacion" class="btn-green text-xs" style="padding: 0.5rem 1rem;">
                 Instalar Aplicación Ahora
             </button>
@@ -41,7 +41,7 @@
         <!-- Barra de búsqueda rápida -->
         <div class="form-card" style="padding: 0.75rem; display: flex; align-items: center; gap: 0.5rem;">
             <span style="font-size: 0.875rem;">🔍</span>
-            <input type="text" id="inputBusqueda" oninput="filtrarLotes()" placeholder="Buscar producto o productor..." style="width: 100%; font-size: 0.875rem; outline: none; padding: 0 0.25rem; color: #334155; border: none; background: transparent;">
+            <input type="text" id="inputBusqueda" oninput="filtrarLotes()" placeholder="Buscar producto o negocio..." style="width: 100%; font-size: 0.875rem; outline: none; padding: 0 0.25rem; color: #334155; border: none; background: transparent;">
             <button type="button" id="btnLimpiarBusqueda" onclick="limpiarBusqueda()" class="hidden" style="background: none; border: none; color: #94a3b8; cursor: pointer; font-size: 0.875rem; font-weight: bold;">✕</button>
         </div>
 
@@ -57,7 +57,7 @@
 
         <!-- Contenedor donde aparecen las cosechas en tiempo real de Supabase -->
         <div id="listaLotes" class="space-y-4">
-            <p class="text-xs text-center" style="color: #64748b; padding: 1rem 0;">Cargando cosechas...</p>
+            <p class="text-xs text-center" style="color: #64748b; padding: 1rem 0;">Cargando productos...</p>
         </div>
 
     </main>
