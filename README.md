@@ -1,7 +1,7 @@
 # AgroBounty (PWA)
 
-AgroBounty es una aplicación web progresiva (PWA) diseñada como una plataforma de subastas exprés y comercialización agrícola, conectando directamente a productores con compradores interesados en lotes del campo.
-La finalidad de nuestra app no es sólo hacer subastas y venta de productos agrícolas, también, ayudamos al medio ambiente y combatimos algunos objetivos ODS, evitando así el desperdicio de alimentos en el campo por sobreproducción o por defectos estéticos, y a su vez, apoyamos al agricultor a cubrir sus gastos de la siembra y producción de su producto.
+AgroBounty es una aplicación web progresiva (PWA) diseñada como una plataforma de subastas exprés y comercialización en general, conectando directamente a productores con compradores interesados en sus productos.
+La finalidad de nuestra app no es sólo hacer subastas y venta de productos excedentes, también, ayudamos al medio ambiente y combatimos algunos objetivos ODS, evitando así el desperdicio de alimentos y productos por sobreproducción o por defectos estéticos, y a su vez, apoyamos al productor o comerciante a cubrir sus gastos y mantenimiento de su producto.
 
 ---
 
@@ -29,12 +29,13 @@ Puedes ver la aplicación funcionando en vivo en el siguiente enlace de GitHub P
 - Para poder ingresar a nuestra app web, sólo crea tu cuenta, o inicia sesión con las credenciales aquí mostradas.
 - El método de pago y el envío de mensaje a través de WhatsApp son simulados por seguridad.
 - Para probar PWA, prueba a abrirla en un dispositivo móvil con un navegador común (funcional en Chrome y Brave) y al ingresar puedes instalar la app en tu bandeja de apps dirigiéndote a las opciones de la página mostradas en la interfaz del navegador e ir a la opción "Añadir a la pantalla principal". Y ahí puedes elegir tanto crear acceso directo como instalar la app.
+- Ya puedes instalarla en tu laptop, solo busca el apartado de instalar app en tus opciones o espera el mensaje emergente.
 
 ---
 
 # Características Principales
 - **Experiencia Nativa (PWA):** Instalable en dispositivos móviles, con soporte para pantalla completa y funcionamiento offline muy básico mediante un Service Worker, ya que depende del internet en su totalidad.
-- **Geolocalización:** Integración con la API de OpenStreetMap para ubicar con precisión los ejidos de los lotes agrícolas.
+- **Geolocalización:** Integración con la API de OpenStreetMap para ubicar con precisión la ubicación del producto.
 - **Autenticación y Base de Datos:** Gestión de usuarios y almacenamiento de productos en tiempo real utilizando Supabase.
 - **Diseño Responsivo:** Interfaz moderna y adaptada tanto para dispositivos móviles como de escritorio.
 
@@ -68,3 +69,4 @@ El proyecto se encuentra organizado bajo buenas prácticas de desarrollo web:
 
 # Acerca de AgroBounty
 Aplicación Web Progresiva creada por *Noé Armenta Rivera* e *Ismael Falcón Espinoza*.
+- V3.0
